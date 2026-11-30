@@ -23,7 +23,7 @@
 
     // Meta descriptions
     "Portfolio d’Elyes Ben Miled, étudiant en BUT Réseaux & Télécommunications à l’IUT de Béziers. Projets en développement logiciel, réseaux, systèmes et hardware.":
-      "Portfolio of Elyes Ben Miled, Networks & Telecommunications student at IUT de Béziers. Projects in software development, networks, systems and hardware.",
+      "Portfolio of Elyes Ben Miled, Networks & Telecommunications student at Béziers's University Institute of Technology. Projects in software development, networks, systems and hardware.",
     "Projets personnels et réalisations techniques d’Elyes Ben Miled.":
       "Personal projects and technical work by Elyes Ben Miled.",
     "Présentation de Shark Gaming Hub, application desktop développée par Elyes Ben Miled.":
