@@ -38,7 +38,7 @@
     "Réseaux, développement logiciel": "Networks, software development",
     "systèmes": "systems",
     "Actuellement en première année de BUT Réseaux & Télécommunications à l’IUT de Béziers, je m’intéresse au développement, aux systèmes et au fonctionnement des réseaux. Je réalise des projets personnels pour apprendre, expérimenter et créer des outils concrets.":
-      "Currently in my first year of a BUT in Networks & Telecommunications at IUT de Béziers, I’m interested in development, systems and how networks work. I build personal projects to learn, experiment and create practical tools.",
+      "Currently in my first year of a BUT in Networks & Telecommunications at Béziers's University Institute of Technology, I’m interested in development, systems and how networks work. I build personal projects to learn, experiment and create practical tools.",
     "Découvrir mes projets": "Explore my projects",
     "Me contacter": "Contact me",
     "Développement": "Development",
@@ -153,7 +153,7 @@
     "Refroidissement": "Cooling",
     "FORMATION ACTUELLE": "CURRENT STUDIES",
     "BUT Réseaux & Télécommunications": "BUT Networks & Telecommunications",
-    "IUT de Béziers · Première année": "IUT de Béziers · First year",
+    "IUT de Béziers · Première année": "Béziers's University Institute of Technology · First year",
     "En formation": "Studying",
     "Compétences en évolution": "Skills in progress",
 
